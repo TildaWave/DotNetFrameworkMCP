@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>McpServer.Framework.Host</RootNamespace>
+    <AssemblyName>McpServer.Framework.Host</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <ProjectReference Include="..\McpServer.Framework\McpServer.Framework.csproj" />
+  </ItemGroup>
+</Project>
